@@ -20,12 +20,16 @@ Technical reports are organized by stable report identifiers, with fixed PDF pat
 - Mathematical optimization and performance analysis
 - Beyond-5G and 6G wireless networks
 
-## Selected Publications
+## Publications
+
+### Peer-reviewed Conference Papers
 
 | Year | Venue | Publication |
 | --- | --- | --- |
-| 2026 | IEEE PIMRC | [Optimal Detection and Phase Optimization in IRS Assisted AmBC with Correlated Ambient Source](https://doi.org/10.1109/PIMRC69400.2026.11711672) |
-| 2024 | IEEE ANTS | [Detection at Multi-Antenna Reader with Correlated RF Source in Ambient Backscatter Communication](https://researchr.org/publication/JhaP24) |
+| 2026 | IEEE PIMRC | [Optimal Detection and Phase Optimization in IRS Assisted AmBC with Correlated Ambient Source](https://doi.org/10.1109/PIMRC69400.2026.11711672)<br>**Anuranjan Jha**, Adarsh Patel |
+| 2026 | IEEE SPCOM | [Detection in Ambient Backscatter Communication System with Multi-Antenna Tag-Reader Pair with Correlated Ambient Source Signal](https://doi.org/10.1109/SPCOM71105.2026.11622949)<br>**Anuranjan Jha**, Adarsh Patel |
+| 2025 | EuCNC & 6G Summit | [Optimal Detector with Correlated RF Source Signal in Ambient Backscatter Communication Systems](https://doi.org/10.1109/EuCNC/6GSummit63408.2025.11036936)<br>**Anuranjan Jha**, Vidhi Desai, Adarsh Patel |
+| 2024 | IEEE ANTS | [Detection at Multi-Antenna Reader with Correlated RF Source in Ambient Backscatter Communication](https://doi.org/10.1109/ANTS63515.2024.10898371)<br>**Anuranjan Jha**, Adarsh Patel |
 
 ## Technical Expertise
 
