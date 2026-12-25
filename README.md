@@ -34,7 +34,7 @@ Technical reports are organized by stable report identifiers, with fixed PDF pat
 | Programming | MATLAB, Python |
 | Mathematical Analysis | Probability theory, linear algebra, statistical signal processing |
 | Optimization | Numerical and mathematical optimization |
-| Simulation | Monte Carlo methods, BER analysis, wireless channel modelling |
+| Simulation | Monte Carlo methods, BER, PD, PFA analysis, wireless channel modelling |
 | Scientific Writing | LaTeX, IEEE manuscript preparation |
 
 ## Research Collaboration
