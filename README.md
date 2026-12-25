@@ -1,6 +1,6 @@
 <h1 align="center">Anuranjan Jha</h1>
 <p align="center"><strong>Ph.D. Scholar · Wireless Communications &amp; Signal Processing</strong><br>Indian Institute of Technology Mandi, India</p>
-<p align="center"><a href="https://www.linkedin.com/in/anuranjanjha/">LinkedIn</a> · <a href="https://orcid.org/0009-0007-7657-2389">ORCID</a> · <a href="https://github.com/Anuranjan055/reports"><strong>Research Archive</strong></a></p>
+<p align="center"><a href="https://www.linkedin.com/in/anuranjanjha/">LinkedIn</a> · <a href="https://orcid.org/0009-0007-7657-2389">ORCID</a> · <a href="https://github.com/Anuranjan-Jha/reports"><strong>Research Archive</strong></a></p>
 
 ## Research Profile
 
@@ -8,7 +8,7 @@ Research at IIT Mandi focuses on statistical signal detection, mathematical mode
 
 ## Research Archive & PDF Resources
 
-[**Browse research reports, technical notes and supplementary material →**](https://github.com/Anuranjan055/reports)
+[**Browse research reports, technical notes and supplementary material →**](https://github.com/Anuranjan-Jha/reports)
 
 Technical reports are organized by stable report identifiers, with fixed PDF paths for revised documents. Registered DOI links will be listed in the archive catalogue when available.
 
