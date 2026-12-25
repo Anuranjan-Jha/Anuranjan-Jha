@@ -1,43 +1,42 @@
-# Anuranjan Jha
+<h1 align="center">Anuranjan Jha</h1>
+<p align="center"><strong>Ph.D. Scholar · Wireless Communications &amp; Signal Processing</strong><br>Indian Institute of Technology Mandi, India</p>
+<p align="center"><a href="https://www.linkedin.com/in/anuranjanjha/">LinkedIn</a> · <a href="https://orcid.org/0009-0007-7657-2389">ORCID</a> · <a href="https://github.com/Anuranjan055/reports"><strong>Research Archive</strong></a></p>
 
-**Ph.D. Scholar | Wireless Communications & Signal Processing**
+## Research Profile
 
-Indian Institute of Technology Mandi, India
+Research at IIT Mandi focuses on statistical signal detection, mathematical modelling, performance analysis, and optimization for emerging wireless communication systems, with particular emphasis on ambient backscatter and reconfigurable intelligent surfaces.
 
-[LinkedIn](https://www.linkedin.com/in/anuranjanjha/) | [ORCID](https://orcid.org/0009-0007-7657-2389)
+## Research Archive & PDF Resources
 
-## About Me
+[**Browse research reports, technical notes and supplementary material →**](https://github.com/Anuranjan055/reports)
 
-Ph.D. researcher at IIT Mandi, specializing in wireless communications and statistical signal processing. Research primarily focuses on signal detection, mathematical modelling, system optimization, and performance analysis for emerging wireless communication systems.
+Technical reports are organized by stable report identifiers, with fixed PDF paths for revised documents. Registered DOI links will be listed in the archive catalogue when available.
 
 ## Research Interests
 
-- Ambient Backscatter Communications (AmBC)
-- Reconfigurable Intelligent Surfaces (RIS/IRS)
-- Statistical Signal Processing and Detection Theory
-- MISO and Massive MIMO Systems
-- Mathematical Optimization
-- Beyond-5G and 6G Wireless Networks
+- Ambient Backscatter Communications (AmBC) and statistical detection theory
+- Reconfigurable Intelligent Surfaces (RIS/IRS) and phase optimization
+- MISO and Massive MIMO
+- Mathematical optimization and performance analysis
+- Beyond-5G and 6G wireless networks
+
+## Selected Publications
+
+| Year | Venue | Publication |
+| --- | --- | --- |
+| 2026 | IEEE PIMRC | [Optimal Detection and Phase Optimization in IRS Assisted AmBC with Correlated Ambient Source](https://doi.org/10.1109/PIMRC69400.2026.11711672) |
+| 2024 | IEEE ANTS | [Detection at Multi-Antenna Reader with Correlated RF Source in Ambient Backscatter Communication](https://researchr.org/publication/JhaP24) |
 
 ## Technical Expertise
 
 | Area | Tools and methodologies |
 | --- | --- |
 | Programming | MATLAB, Python |
-| Mathematical Analysis | Probability Theory, Linear Algebra, Statistical Signal Processing |
-| Optimization | Numerical and Mathematical Optimization |
-| Simulation | Monte Carlo Methods, BER Analysis, Wireless Channel Modelling |
-| Scientific Writing | LaTeX, IEEE Manuscript Preparation |
-
-## Selected Publications
-
-- **Optimal Detection and Phase Optimization in IRS Assisted AmBC with Correlated Ambient Source**, IEEE PIMRC, 2026. [Paper](https://doi.org/10.1109/PIMRC69400.2026.11711672)
-- **Detection at Multi-Antenna Reader with Correlated RF Source in Ambient Backscatter Communication**, IEEE ANTS, 2024. [Paper](https://researchr.org/publication/JhaP24)
+| Mathematical Analysis | Probability theory, linear algebra, statistical signal processing |
+| Optimization | Numerical and mathematical optimization |
+| Simulation | Monte Carlo methods, BER analysis, wireless channel modelling |
+| Scientific Writing | LaTeX, IEEE manuscript preparation |
 
 ## Research Collaboration
 
 Open to academic and research collaborations in wireless communications, signal processing, intelligent wireless networks, and mathematical optimization.
-
----
-
-*Advancing wireless communications through mathematical analysis and reproducible computational research.*
