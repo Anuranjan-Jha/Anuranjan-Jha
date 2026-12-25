@@ -16,7 +16,6 @@ Ph.D. researcher at IIT Mandi, specializing in wireless communications and stati
 - Reconfigurable Intelligent Surfaces (RIS/IRS)
 - Statistical Signal Processing and Detection Theory
 - MISO and Massive MIMO Systems
-- Cell-Free Massive MIMO
 - Mathematical Optimization
 - Beyond-5G and 6G Wireless Networks
 
