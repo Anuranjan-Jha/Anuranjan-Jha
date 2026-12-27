@@ -23,6 +23,22 @@ Technical reports are organized by stable report identifiers, with fixed PDF pat
 ## Publications
 
 <!-- PUBLICATIONS:START -->
+### Academic resources and publication overview
+
+[**Academic CV (PDF)**](https://anuranjan-jha.github.io/resources/Anuranjan-Jha-CV.pdf) · [**Download BibTeX**](https://anuranjan-jha.github.io/resources/publications.bib) · [Research archive](https://anuranjan-jha.github.io/reports/)
+
+**4 verified publications** · 0 journal papers · 4 conference papers
+
+**By publication year:** 2026: 2 · 2025: 1 · 2024: 1
+
+### Recent publications
+
+- [Detection in Ambient Backscatter Communication System with Multi-Antenna Tag-Reader Pair with Correlated Ambient Source Signal](https://doi.org/10.1109/spcom71105.2026.11622949) (2026)
+- [Optimal Detection and Phase Optimization in IRS Assisted AmBC with Correlated Ambient Source](https://doi.org/10.1109/pimrc69400.2026.11711672) (2026)
+- [Optimal Detector with Correlated RF Source Signal in Ambient Backscatter Communication Systems](https://doi.org/10.1109/eucnc/6gsummit63408.2025.11036936) (2025)
+
+*Published journal and conference papers only; excludes reports and unpublished work.*
+
 ### Journal and Conference Papers
 
 | Year | Venue | Publication |
