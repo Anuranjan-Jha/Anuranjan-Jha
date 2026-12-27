@@ -49,6 +49,12 @@ Technical reports are organized by stable report identifiers, with fixed PDF pat
 | 2024 | IEEE ANTS | [Detection at Multi-Antenna Reader with Correlated RF Source in Ambient Backscatter Communication](https://doi.org/10.1109/ANTS63515.2024.10898371)<br>**Anuranjan Jha**, Adarsh Patel |
 
 *Automatically synchronized from [ORCID](https://orcid.org/0009-0007-7657-2389) and [Crossref](https://api.crossref.org/works?filter=orcid:0009-0007-7657-2389). Latest source check: December 2026. See the [academic website](https://anuranjan-jha.github.io/#publications) for publication links and supplementary material.*
+
+## Peer-review service
+
+**5 public ORCID peer-review credits** — organization-credited, auto-checked 27 Dec 2026.
+
+Only aggregate public ORCID credits are shown. [Web of Science: current verified total](https://www.webofscience.com/wos/author/record/QWD-9941-2026) · [ORCID](https://orcid.org/0009-0007-7657-2389) · [Academic website](https://anuranjan-jha.github.io/#experience).
 <!-- PUBLICATIONS:END -->
 
 ## Technical Expertise
