@@ -1,6 +1,6 @@
 <h1 align="center">Anuranjan Jha</h1>
 <p align="center"><strong>Ph.D. Scholar · Wireless Communications &amp; Signal Processing</strong><br>Indian Institute of Technology Mandi, India</p>
-<p align="center"><a href="https://anuranjan-jha.github.io/"><strong>Academic Website</strong></a> · <a href="https://www.linkedin.com/in/anuranjanjha/">LinkedIn</a> · <a href="https://orcid.org/0009-0007-7657-2389">ORCID</a> · <a href="https://github.com/Anuranjan-Jha/reports"><strong>Research Archive</strong></a></p>
+<p align="center"><a href="https://anuranjan-jha.github.io/"><strong>Academic Website</strong></a> · <a href="https://www.linkedin.com/in/anuranjanjha/">LinkedIn</a> · <a href="https://orcid.org/0009-0007-7657-2389">ORCID</a> · <a href="https://www.webofscience.com/wos/author/record/QWD-9941-2026">Web of Science</a> · <a href="https://github.com/Anuranjan-Jha/reports"><strong>Research Archive</strong></a></p>
 
 ## Research Profile
 
