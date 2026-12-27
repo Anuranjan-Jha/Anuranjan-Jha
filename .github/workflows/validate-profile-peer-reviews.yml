@@ -1,0 +1,43 @@
+name: Validate public profile peer-review update
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'scripts/sync_profile_publications.py'
+      - 'README.md'
+      - '.github/workflows/validate-profile-peer-reviews.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Validate live aggregate, privacy, and README preservation
+        run: |
+          python3 - <<'PY'
+          import runpy
+          from pathlib import Path
+          m = runpy.run_path('scripts/sync_profile_publications.py', run_name='validation')
+          m['self_test']()
+          feed, month = m['fetch_feed']()
+          assert feed is not None
+          data = feed['peer_reviews']
+          assert type(data['count']) is int and data['count'] >= 0
+          assert isinstance(data['checked_at'], str)
+          original = Path('README.md').read_text()
+          updated = m['update_readme'](original, feed, month)
+          start, end = m['START'], m['END']
+          assert original.split(start, 1)[0] == updated.split(start, 1)[0]
+          assert original.split(end, 1)[1] == updated.split(end, 1)[1]
+          assert updated.count('## Peer-review service') == 1
+          assert m['peer_review_section'](feed) in updated
+          assert m['update_readme'](updated, feed, month) == updated
+          print(f"Live public review aggregate verified: {data['count']}; README preservation and privacy checks passed.")
+          PY
