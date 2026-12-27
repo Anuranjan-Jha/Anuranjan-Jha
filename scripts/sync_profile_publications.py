@@ -77,6 +77,30 @@ def row_from_record(record):
     return doi, year, f"| {year} | {venue} | [{title}]({url})<br>{authors} |"
 
 
+def peer_review_section(feed):
+    """Render only the verified site's public aggregate count and check date."""
+    fallback = "**4 verified peer reviews** — Web of Science, confirmed 27 Dec 2026."
+    detail = "Public ORCID credit count temporarily unavailable."
+    data = feed.get("peer_reviews")
+    if isinstance(data, dict):
+        count = data.get("count")
+        try:
+            checked = dt.datetime.fromisoformat(data["checked_at"].replace("Z", "+00:00"))
+            if checked.tzinfo is None or type(count) is not int or count < 0:
+                raise ValueError("Invalid aggregate")
+            date = checked.astimezone(dt.timezone(dt.timedelta(hours=5, minutes=30))).strftime("%d %b %Y").lstrip("0")
+            if count >= 4:
+                fallback = f"**{count} public ORCID peer-review credits** — organization-credited, auto-checked {date}."
+                detail = "Only aggregate public ORCID credits are shown."
+            else:
+                detail = f"{count} public ORCID peer-review credit{'s' if count != 1 else ''} — auto-checked {date}."
+        except (AttributeError, KeyError, TypeError, ValueError, OverflowError):
+            pass
+    return ("\n## Peer-review service\n\n" + fallback + "\n\n" + detail +
+            " [Web of Science: current verified total](https://www.webofscience.com/wos/author/record/QWD-9941-2026) · "
+            "[ORCID](https://orcid.org/" + ORCID + ") · [Academic website](https://anuranjan-jha.github.io/#experience).\n")
+
+
 def update_readme(original, feed, month):
     if original.count(START) != 1 or original.count(END) != 1:
         raise ValueError("Expected exactly one pair of publication markers")
@@ -131,7 +155,7 @@ def update_readme(original, feed, month):
               ") and [Crossref](https://api.crossref.org/works?filter=orcid:" + ORCID +
               "). Latest source check: " + month + ". See the [academic website]"
               "(https://anuranjan-jha.github.io/#publications) for publication links and supplementary material.*")
-    replacement = overview + "\n### Journal and Conference Papers\n\n| Year | Venue | Publication |\n| --- | --- | --- |\n" + "\n".join(ordered) + "\n\n" + footer + "\n"
+    replacement = overview + "\n### Journal and Conference Papers\n\n| Year | Venue | Publication |\n| --- | --- | --- |\n" + "\n".join(ordered) + "\n\n" + footer + "\n" + peer_review_section(feed)
     return before + START + replacement + END + after
 
 
@@ -146,6 +170,14 @@ def self_test():
     assert "Synthetic &#124; test" in result and result.index("2026 |") < result.index("2024 |")
     assert update_readme(result, fixture, "December 2026") == result
     assert update_readme(result, {"records": []}, "December 2026") == result
+    review_feed = dict(fixture, peer_reviews={"count": 5, "checked_at": "2026-12-27T09:00:00+00:00", "review_text": "DO NOT DISPLAY"})
+    review_result = update_readme(example, review_feed, "December 2026")
+    assert "**5 public ORCID peer-review credits**" in review_result and "DO NOT DISPLAY" not in review_result
+    assert update_readme(review_result, review_feed, "December 2026") == review_result
+    smaller = dict(fixture, peer_reviews={"count": 1, "checked_at": "2026-12-27T09:00:00+00:00"})
+    assert "**4 verified peer reviews**" in update_readme(example, smaller, "December 2026")
+    invalid = dict(fixture, peer_reviews={"count": True, "checked_at": "secret"})
+    assert "temporarily unavailable" in update_readme(example, invalid, "December 2026")
     print("Self-tests passed: preservation, ordering, new DOI insertion, escaping and deduplication.")
 
 
