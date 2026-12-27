@@ -101,11 +101,37 @@ def update_readme(original, feed, month):
         if doi not in CURATED or doi not in rows:
             rows[doi] = (year, row)
     ordered = [row for _, row in sorted(rows.values(), key=lambda entry: -entry[0])]
+    valid = {}
+    for record in feed["records"]:
+        parsed = row_from_record(record)
+        if parsed is not None:
+            valid[parsed[0]] = record
+    if not valid:
+        return original  # Preserve the previous verified overview if the source is empty.
+    verified = sorted(valid.values(), key=lambda r: (-r["year"], str(r["title"]).casefold(), doi_key(r["doi"])))
+    journal_count = sum(r["type"] == "journal-article" for r in verified)
+    conference_count = len(verified) - journal_count
+    by_year = {}
+    for r in verified:
+        by_year[r["year"]] = by_year.get(r["year"], 0) + 1
+    year_text = " · ".join(f"{year}: {count}" for year, count in sorted(by_year.items(), reverse=True))
+    recent = []
+    for r in verified[:3]:
+        url = "https://doi.org/" + quote(doi_key(r["doi"]), safe="/")
+        recent.append(f"- [{escape(r['title'])}]({url}) ({r['year']})")
+    overview = ("\n### Academic resources and publication overview\n\n"
+                "[**Academic CV (PDF)**](https://anuranjan-jha.github.io/resources/Anuranjan-Jha-CV.pdf) · "
+                "[**Download BibTeX**](https://anuranjan-jha.github.io/resources/publications.bib) · "
+                "[Research archive](https://anuranjan-jha.github.io/reports/)\n\n"
+                f"**{len(verified)} verified publications** · {journal_count} journal papers · {conference_count} conference papers\n\n"
+                f"**By publication year:** {year_text}\n\n"
+                "### Recent publications\n\n" + "\n".join(recent) + "\n\n"
+                "*Published journal and conference papers only; excludes reports and unpublished work.*\n")
     footer = ("*Automatically synchronized from [ORCID](https://orcid.org/" + ORCID +
               ") and [Crossref](https://api.crossref.org/works?filter=orcid:" + ORCID +
               "). Latest source check: " + month + ". See the [academic website]"
               "(https://anuranjan-jha.github.io/#publications) for publication links and supplementary material.*")
-    replacement = "\n### Journal and Conference Papers\n\n| Year | Venue | Publication |\n| --- | --- | --- |\n" + "\n".join(ordered) + "\n\n" + footer + "\n"
+    replacement = overview + "\n### Journal and Conference Papers\n\n| Year | Venue | Publication |\n| --- | --- | --- |\n" + "\n".join(ordered) + "\n\n" + footer + "\n"
     return before + START + replacement + END + after
 
 
@@ -115,7 +141,8 @@ def self_test():
                             "type": "journal-article", "venue": "Example journal", "authors": ["Anuranjan Jha"],
                             "verified_by": "ORCID + Crossref"}]}
     result = update_readme(example, fixture, "December 2026")
-    assert result.count("10.1234/example") == 1 and "Curated title" in result
+    assert sum("10.1234/example" in line for line in result.splitlines() if line.startswith("| ")) == 1 and "Curated title" in result
+    assert "**1 verified publications**" in result and "1 journal papers" in result
     assert "Synthetic &#124; test" in result and result.index("2026 |") < result.index("2024 |")
     assert update_readme(result, fixture, "December 2026") == result
     assert update_readme(result, {"records": []}, "December 2026") == result
