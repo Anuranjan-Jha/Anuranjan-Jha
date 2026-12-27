@@ -22,7 +22,8 @@ Technical reports are organized by stable report identifiers, with fixed PDF pat
 
 ## Publications
 
-### Peer-reviewed Conference Papers
+<!-- PUBLICATIONS:START -->
+### Journal and Conference Papers
 
 | Year | Venue | Publication |
 | --- | --- | --- |
@@ -30,6 +31,9 @@ Technical reports are organized by stable report identifiers, with fixed PDF pat
 | 2026 | IEEE SPCOM | [Detection in Ambient Backscatter Communication System with Multi-Antenna Tag-Reader Pair with Correlated Ambient Source Signal](https://doi.org/10.1109/SPCOM71105.2026.11622949)<br>**Anuranjan Jha**, Adarsh Patel |
 | 2025 | EuCNC & 6G Summit | [Optimal Detector with Correlated RF Source Signal in Ambient Backscatter Communication Systems](https://doi.org/10.1109/EuCNC/6GSummit63408.2025.11036936)<br>**Anuranjan Jha**, Vidhi Desai, Adarsh Patel |
 | 2024 | IEEE ANTS | [Detection at Multi-Antenna Reader with Correlated RF Source in Ambient Backscatter Communication](https://doi.org/10.1109/ANTS63515.2024.10898371)<br>**Anuranjan Jha**, Adarsh Patel |
+
+*Automatically synchronized from [ORCID](https://orcid.org/0009-0007-7657-2389) and [Crossref](https://api.crossref.org/works?filter=orcid:0009-0007-7657-2389). See the [academic website](https://anuranjan-jha.github.io/#publications) for publication links and supplementary material.*
+<!-- PUBLICATIONS:END -->
 
 ## Technical Expertise
 
