@@ -48,11 +48,11 @@ Technical reports are organized by stable report identifiers, with fixed PDF pat
 | 2025 | EuCNC & 6G Summit | [Optimal Detector with Correlated RF Source Signal in Ambient Backscatter Communication Systems](https://doi.org/10.1109/EuCNC/6GSummit63408.2025.11036936)<br>**Anuranjan Jha**, Vidhi Desai, Adarsh Patel |
 | 2024 | IEEE ANTS | [Detection at Multi-Antenna Reader with Correlated RF Source in Ambient Backscatter Communication](https://doi.org/10.1109/ANTS63515.2024.10898371)<br>**Anuranjan Jha**, Adarsh Patel |
 
-*Automatically synchronized from [ORCID](https://orcid.org/0009-0007-7657-2389) and [Crossref](https://api.crossref.org/works?filter=orcid:0009-0007-7657-2389). Latest source check: December 2026. See the [academic website](https://anuranjan-jha.github.io/#publications) for publication links and supplementary material.*
+*Automatically synchronized from [ORCID](https://orcid.org/0009-0007-7657-2389) and [Crossref](https://api.crossref.org/works?filter=orcid:0009-0007-7657-2389). Latest source check: January 2027. See the [academic website](https://anuranjan-jha.github.io/#publications) for publication links and supplementary material.*
 
 ## Peer-review service
 
-**5 public ORCID peer-review credits** — organization-credited, auto-checked 31 Dec 2026.
+**5 public ORCID peer-review credits** — organization-credited, auto-checked 1 Jan 2027.
 
 Only aggregate public ORCID credits are shown. [Web of Science: current verified total](https://www.webofscience.com/wos/author/record/QWD-9941-2026) · [ORCID](https://orcid.org/0009-0007-7657-2389) · [Academic website](https://anuranjan-jha.github.io/#experience).
 <!-- PUBLICATIONS:END -->
