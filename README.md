@@ -52,7 +52,7 @@ Technical reports are organized by stable report identifiers, with fixed PDF pat
 
 ## Peer-review service
 
-**5 public ORCID peer-review credits** — organization-credited, auto-checked 1 Jan 2027.
+**5 public ORCID peer-review credits** — organization-credited, auto-checked 2 Jan 2027.
 
 Only aggregate public ORCID credits are shown. [Web of Science: current verified total](https://www.webofscience.com/wos/author/record/QWD-9941-2026) · [ORCID](https://orcid.org/0009-0007-7657-2389) · [Academic website](https://anuranjan-jha.github.io/#experience).
 <!-- PUBLICATIONS:END -->
